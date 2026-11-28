@@ -69,6 +69,8 @@
     if (page === "privacy") {
       content = app.privacyUrl
         ? `<div class="notice-card"><span class="notice-icon" aria-hidden="true">i</span><div><h2>プライバシーポリシー</h2><p>${escapeHtml(app.name)}のプライバシーポリシーは、次のページで公開されています。</p><a class="button button-primary external-link" href="${escapeHtml(app.privacyUrl)}" target="_blank" rel="noopener noreferrer">プライバシーポリシーを確認する</a></div></div>`
+        : app.privacyPolicy
+          ? `<article class="privacy-policy"><p>最終更新日：${escapeHtml(app.privacyPolicy.updatedAt)}</p>${app.privacyPolicy.sections.map((section) => `<section class="policy-section"><h2>${escapeHtml(section.title)}</h2>${section.paragraphs.map((paragraph) => `<p>${escapeHtml(paragraph)}</p>`).join("")}${section.contactLink && settings.contactUrl ? `<p><a class="text-link external-link" href="${escapeHtml(settings.contactUrl)}" target="_blank" rel="noopener noreferrer">お問い合わせフォーム</a></p>` : ""}</section>`).join("")}</article>`
         : `<div class="notice-card"><span class="notice-icon" aria-hidden="true">i</span><div><h2>正式な内容は未掲載です</h2><p>${escapeHtml(app.name)}のプライバシーポリシーは現在準備中です。正式な文書が確定した後、このページを更新します。</p></div></div><p class="placeholder-note">このページは公開前の仮ページです。正式なプライバシーポリシーとして使用しないでください。</p>`;
     } else if (page === "support") {
       content = settings.contactUrl
