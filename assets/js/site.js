@@ -11,10 +11,10 @@
   if (header) {
     header.innerHTML = `
       <div class="header-inner">
-        <a class="brand" href="${root}/index.html" aria-label="APP PORTAL トップページ"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span>APP <b>PORTAL</b></span></a>
+        <a class="brand" href="${root}/index.html" aria-label="臨床工学DX Lab トップページ"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span class="brand-name">臨床工学DX Lab<small>Clinical Engineering DX Lab</small></span></a>
         <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span><span class="sr-only">メニュー</span></button>
         <nav class="primary-nav" id="primary-nav" aria-label="メインナビゲーション">
-          <a href="${root}/index.html#apps">アプリ一覧</a><a href="${root}/index.html#approach">開発方針</a><a href="${root}/index.html#about">開発者について</a><a class="nav-contact" href="${root}/index.html#contact">お問い合わせ</a>
+          <a href="${root}/index.html#apps">アプリ一覧</a><a href="${root}/index.html#approach">医療DX・業務改善</a><a href="${root}/index.html#about">サイトについて</a><a class="nav-contact" href="${root}/index.html#contact">お問い合わせ</a>
         </nav>
       </div>`;
   }
@@ -22,8 +22,8 @@
   const footer = document.querySelector("[data-site-footer]");
   if (footer) {
     footer.innerHTML = `
-      <div class="footer-main"><a class="brand brand-footer" href="${root}/index.html"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span>APP <b>PORTAL</b></span></a><p>医療現場の課題を、アプリで解決する。</p></div>
-      <div class="footer-bottom"><span>© APP PORTAL</span><nav aria-label="フッターナビゲーション"><a href="${root}/index.html#apps">アプリ一覧</a><a href="${root}/index.html#about">開発者について</a><a href="${root}/index.html#contact">お問い合わせ</a></nav></div>`;
+      <div class="footer-main"><a class="brand brand-footer" href="${root}/index.html"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span class="brand-name">臨床工学DX Lab<small>Clinical Engineering DX Lab</small></span></a><p>医療現場の課題を、技術と研究で解決する。</p></div>
+      <div class="footer-bottom"><span>© 臨床工学DX Lab</span><nav aria-label="フッターナビゲーション"><a href="${root}/index.html#apps">アプリ一覧</a><a href="${root}/index.html#about">サイトについて</a><a href="${root}/index.html#contact">お問い合わせ</a></nav></div>`;
   }
 
   const contactLink = document.querySelector("[data-contact-form]");
@@ -39,7 +39,7 @@
   };
 
   const iconImage = (app) => app.icon
-    ? `<img class="app-icon-image" src="${root}/${escapeHtml(app.icon)}" alt="" loading="lazy">`
+    ? `<img class="app-icon-image" src="${root}/${escapeHtml(app.icon)}" alt="${escapeHtml(app.name)}のアプリアイコン" loading="lazy" decoding="async">`
     : "";
 
   const list = document.querySelector("[data-app-list]");
@@ -91,7 +91,17 @@
     appPage.innerHTML = `
       <section class="app-detail-hero"><a class="back-link" href="${root}/index.html#apps">アプリ一覧へ戻る</a><p class="eyebrow">${escapeHtml(app.name)} / ${escapeHtml(pageTitle)}</p><h1>${escapeHtml(app.name)}</h1><p class="detail-category">${escapeHtml(app.category)}</p><span class="pill pill-muted">${escapeHtml(statuses[app.status] || statuses.unset)}</span></section>
       <div class="detail-content"><nav class="detail-tabs" aria-label="アプリ情報"><a class="${page === "overview" ? "is-current" : ""}" href="${root}/apps/${escapeHtml(app.slug)}/index.html">アプリ紹介</a><a class="${page === "privacy" ? "is-current" : ""}" href="${root}/apps/${escapeHtml(app.slug)}/privacy.html">プライバシーポリシー</a><a class="${page === "support" ? "is-current" : ""}" href="${root}/apps/${escapeHtml(app.slug)}/support.html">サポート</a></nav>${content}</div>`;
-    document.title = `${app.name}｜${pageTitle} — APP PORTAL`;
+      document.title = `${app.name}｜${pageTitle} — 臨床工学DX Lab`;
+      const description = document.querySelector('meta[name="description"]');
+      const canonical = document.querySelector('link[rel="canonical"]');
+      const ogTitle = document.querySelector('meta[property="og:title"]');
+      const ogDescription = document.querySelector('meta[property="og:description"]');
+      const ogUrl = document.querySelector('meta[property="og:url"]');
+      if (description && page === "overview") description.content = `${app.name}の紹介。${app.category}として、医療現場の業務改善を支援するアプリの機能と掲載情報を紹介します。`;
+      if (canonical) canonical.href = `https://nanashinoce.github.io/APP-portal/apps/${app.slug}/${page === "privacy" || page === "support" ? page + ".html" : "index.html"}`;
+      if (ogTitle) ogTitle.content = document.title;
+      if (ogDescription && description) ogDescription.content = description.content;
+      if (ogUrl && canonical) ogUrl.content = canonical.href;
   }
 
   const toggle = document.querySelector(".menu-toggle");

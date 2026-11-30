@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">臨床工学DX Lab</title>
+  <desc id="desc">医療現場の課題を、技術と研究で解決する。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7f9fc"/><stop offset="1" stop-color="#eaf1f7"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="1010" cy="300" r="210" fill="none" stroke="#d8e3ee" stroke-width="2"/>
+  <circle cx="1010" cy="300" r="145" fill="none" stroke="#cad9e7" stroke-width="2" stroke-dasharray="7 10"/>
+  <circle cx="1010" cy="300" r="88" fill="#fff"/>
+  <path d="M1010 256v88M966 300h88" stroke="#6f9cc1" stroke-width="18" stroke-linecap="round"/>
+  <rect x="90" y="101" width="14" height="14" rx="7" fill="#6d99bf"/>
+  <text x="126" y="115" fill="#66809b" font-family="Arial,sans-serif" font-size="22" font-weight="700" letter-spacing="4">CLINICAL ENGINEERING DX LAB</text>
+  <text x="90" y="260" fill="#142d46" font-family="sans-serif" font-size="58" font-weight="700">臨床工学DX Lab</text>
+  <text x="90" y="326" fill="#77899a" font-family="Arial,sans-serif" font-size="23" letter-spacing="2">Clinical Engineering DX Lab</text>
+  <text x="90" y="435" fill="#142d46" font-family="sans-serif" font-size="36" font-weight="600">医療現場の課題を、</text>
+  <text x="90" y="491" fill="#376b9a" font-family="sans-serif" font-size="36" font-weight="600">技術と研究で解決する。</text>
+  <path d="M90 545h660" stroke="#d6e0e9" stroke-width="2"/>
+  <text x="90" y="582" fill="#64778b" font-family="sans-serif" font-size="20">臨床工学技士による医療業務改善・ICT活用・アプリ開発</text>
+</svg>

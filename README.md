@@ -1,6 +1,6 @@
-# APP PORTAL
+# 臨床工学DX Lab
 
-医療現場の課題を、アプリで解決する。複数のアプリを紹介する静的な公式サイトです。HTML・CSS・JavaScriptだけで構成し、GitHub Pagesのプロジェクトサイトで動作する相対パスを使っています。
+臨床工学技士による医療業務改善・ICT活用・アプリ開発・学術研究の情報を発信する静的サイトです。HTML・CSS・JavaScriptだけで構成し、GitHub Pagesのプロジェクトサイトで動作する相対パスを使っています。公開URLは `https://nanashinoce.github.io/APP-portal/` です。
 
 ## ローカルプレビュー
 
@@ -23,3 +23,9 @@ python3 -m http.server 8000
 - VA Note、DialyOrderのスクリーンショット
 
 VA Noteの配信状態・App Store・プライバシーポリシー、MediRepoのスクリーンショット、共通のお問い合わせフォームと開発者プロフィールは登録済みです。未確定情報はサイト上で未設定・準備中と表示しています。情報確定後に正式な内容へ差し替えてください。
+
+## SEO・検索エンジン
+
+- ページ別のtitle、description、canonical、OGPは各HTMLの`<head>`に設定しています。
+- `sitemap.xml`に公開対象ページを列挙し、`robots.txt`から参照しています。現時点でnoindexやクロール拒否は設定していません。
+- Google Search ConsoleでHTMLタグによる所有権確認を行う場合は、発行された`google-site-verification`メタタグを`index.html`の`<head>`内にあるコメント位置へ追加してください。確認後にサイトマップ`https://nanashinoce.github.io/APP-portal/sitemap.xml`を送信します。
