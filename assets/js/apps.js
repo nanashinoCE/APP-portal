@@ -11,6 +11,9 @@ window.APP_CATALOG = [
       "PDF出力、匿名化処理、バックアップ機能を備えています。"
     ],
     status: "live",
+    version: "2.4",
+    firstReleaseDate: "2026年7月6日",
+    latestReleaseDate: "2026年12月2日",
     visual: "vascular",
     icon: "assets/images/va-note.png",
     storeUrl: "https://apps.apple.com/jp/app/va-note/id6761423246",
@@ -29,9 +32,13 @@ window.APP_CATALOG = [
       "QRコードとGS1バーコードの読み取りに対応します。",
       "ダッシュボードで件数の把握や比較ができます。"
     ],
-    status: "preparing",
+    status: "live",
+    version: "1.0",
+    firstReleaseDate: "2026年12月2日",
+    latestReleaseDate: "2026年12月2日",
     visual: "repair",
     icon: "assets/images/medirepo.png",
+    storeUrl: "https://apps.apple.com/jp/app/medirepo-%E3%83%A1%E3%83%87%E3%82%A3%E3%83%AC%E3%83%9D/id6838589103",
     privacyPolicy: {
       updatedAt: "2026年11月29日",
       sections: [
@@ -122,14 +129,19 @@ window.APP_CATALOG = [
     slug: "dialyorder",
     name: "DialyOrder",
     category: "透析液製剤発注支援アプリ",
-    summary: "日常の使用数から透析液の発注量を予測。",
+    summary: "発注計算・使用実績・発注履歴・集計をひとつに。",
     features: [
-      "日常の使用数をもとに、透析液の発注量を予測できます。",
-      "様々な透析液の使用状態に対応します。"
+      "期間や災害備蓄を設定し、透析液製剤・関連品の必要箱数を見積もれます。",
+      "患者数や使用量を日別・週別・月別に記録できます。",
+      "発注履歴を確認し、使用量や発注量をグラフで集計できます。"
     ],
-    status: "development",
+    status: "live",
+    version: "1.0",
+    firstReleaseDate: "2026年12月3日",
+    latestReleaseDate: "2026年12月3日",
     visual: "order",
     icon: "assets/images/dialyorder.png",
+    storeUrl: "https://apps.apple.com/app/dialyorder-%E3%83%80%E3%82%A4%E3%82%A2%E3%83%AA%E3%83%BC%E3%82%AA%E3%83%BC%E3%83%80%E3%83%BC/id6838293566",
     privacyPolicy: {
       updatedAt: "2026年11月30日",
       sections: [
@@ -193,7 +205,15 @@ window.APP_CATALOG = [
         }
       ]
     },
-    screenshots: []
+    screenshots: [
+      { src: "assets/images/dialyorder-screens/01-home.png", alt: "DialyOrderのホーム画面" },
+      { src: "assets/images/dialyorder-screens/02-order-settings.png", alt: "発注条件の設定画面" },
+      { src: "assets/images/dialyorder-screens/03-order-estimate.png", alt: "透析液製剤の発注数見積もり画面" },
+      { src: "assets/images/dialyorder-screens/04-usage-records.png", alt: "使用実績の一覧画面" },
+      { src: "assets/images/dialyorder-screens/05-usage-detail.png", alt: "使用実績の詳細画面" },
+      { src: "assets/images/dialyorder-screens/06-order-history.png", alt: "発注履歴の一覧画面" },
+      { src: "assets/images/dialyorder-screens/07-dashboard-graph.png", alt: "発注量をグラフで示すダッシュボード" }
+    ]
   }
 ];
 
