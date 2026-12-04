@@ -7,23 +7,30 @@ window.APP_CATALOG = [
     summary: "シャントエコーからVAIVT、画像管理までを一つの端末で管理。",
     features: [
       "シャントエコーからVAIVT、画像管理まで、VA管理を一つの端末で管理できます。",
-      "施設ごとのアラート値や患者個別のアラートを設定し、異常の早期発見を支援します。",
+      "患者別計測値の強調表示機能や、施設ごとの計測値強調機能を備え、異常の早期発見を支援します。",
       "PDF出力、匿名化処理、バックアップ機能を備えています。"
     ],
     status: "live",
-    version: "2.4",
+    version: "2.4.1",
     firstReleaseDate: "2026年7月6日",
-    latestReleaseDate: "2026年12月2日",
+    latestReleaseDate: "2026年12月4日",
+    screenshotNotice: "掲載している画像は開発時に作成したサンプルです。画像内の氏名・ID・測定値・画像などは加工または架空のデータであり、実在の患者データは使用していません。",
     visual: "vascular",
     icon: "assets/images/va-note.png",
     storeUrl: "https://apps.apple.com/jp/app/va-note/id6761423246",
     privacyUrl: "https://nanashinoce.github.io/VAapp-setsumei/privacy.html",
-    screenshots: []
+    screenshots: [
+      { src: "assets/images/va-note-screens/05-dashboard.png", alt: "VA Noteのダッシュボード画面" },
+      { src: "assets/images/va-note-screens/01-patient-detail.png", alt: "VA Noteの患者詳細画面" },
+      { src: "assets/images/va-note-screens/02-shunt-echo-list.png", alt: "VA Noteのシャントエコーレポート一覧画面" },
+      { src: "assets/images/va-note-screens/03-shunt-echo-detail.png", alt: "VA Noteのシャントエコーレポート詳細画面" },
+      { src: "assets/images/va-note-screens/04-vaivt-detail.jpg", alt: "VA NoteのVAIVT詳細画面" }
+    ]
   },
   {
     slug: "medirepo",
-    name: "MediRepo",
-    reading: "メディレポ",
+    name: "ME Repair Report",
+    reading: "MEリペア",
     category: "医療機器の修理依頼・対応履歴管理アプリ",
     summary: "医療機器の修理依頼を、画像や動画を添えて簡単に報告。",
     features: [
@@ -33,11 +40,11 @@ window.APP_CATALOG = [
       "ダッシュボードで件数の把握や比較ができます。"
     ],
     status: "live",
-    version: "1.0",
+    version: "1.1",
     firstReleaseDate: "2026年12月2日",
-    latestReleaseDate: "2026年12月2日",
+    latestReleaseDate: "2026年12月4日",
     visual: "repair",
-    icon: "assets/images/medirepo.png",
+    icon: "assets/images/me-repair-report.png",
     storeUrl: "https://apps.apple.com/jp/app/medirepo-%E3%83%A1%E3%83%87%E3%82%A3%E3%83%AC%E3%83%9D/id6838589103",
     privacyPolicy: {
       updatedAt: "2026年11月29日",
@@ -45,7 +52,7 @@ window.APP_CATALOG = [
         {
           title: "1. 適用範囲と運営者",
           paragraphs: [
-            "本ポリシーは、MediRepo（以下「本アプリ」）における利用者情報の取扱いを定めるものです。運営者はAPP PORTAL（開発者：nanashinoCE）です。"
+            "本ポリシーは、ME Repair Report（MEリペア、以下「本アプリ」）における利用者情報の取扱いを定めるものです。運営者はAPP PORTAL（開発者：nanashinoCE）です。"
           ]
         },
         {
@@ -117,12 +124,12 @@ window.APP_CATALOG = [
       ]
     },
     screenshots: [
-      { src: "assets/images/medirepo-screens/01-home.png", alt: "MediRepoのホーム画面" },
-      { src: "assets/images/medirepo-screens/02-registration.png", alt: "MediRepoの修理依頼登録画面" },
-      { src: "assets/images/medirepo-screens/03-scan.png", alt: "MediRepoのバーコード読み取り画面" },
-      { src: "assets/images/medirepo-screens/04-timeline.png", alt: "MediRepoの対応タイムライン画面" },
-      { src: "assets/images/medirepo-screens/05-dashboard.png", alt: "MediRepoのダッシュボード画面" },
-      { src: "assets/images/medirepo-screens/06-history.png", alt: "MediRepoの修理依頼履歴画面" }
+      { src: "assets/images/medirepo-screens/01-home.png", alt: "ME Repair Reportのホーム画面" },
+      { src: "assets/images/medirepo-screens/02-registration.png", alt: "ME Repair Reportの修理依頼登録画面" },
+      { src: "assets/images/medirepo-screens/03-scan.png", alt: "ME Repair Reportのバーコード読み取り画面" },
+      { src: "assets/images/medirepo-screens/04-timeline.png", alt: "ME Repair Reportの対応タイムライン画面" },
+      { src: "assets/images/medirepo-screens/05-dashboard.png", alt: "ME Repair Reportのダッシュボード画面" },
+      { src: "assets/images/medirepo-screens/06-history.png", alt: "ME Repair Reportの修理依頼履歴画面" }
     ]
   },
   {

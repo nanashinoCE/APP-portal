@@ -78,7 +78,7 @@
         : `<div class="notice-card"><span class="notice-icon" aria-hidden="true">?</span><div><h2>サポート情報は準備中です</h2><p>${escapeHtml(app.name)}のサポート窓口・対応方法は未設定です。情報が確定次第、このページを更新します。</p></div></div><p class="placeholder-note">お問い合わせ先や受付条件は、確定後に掲載します。</p>`;
     } else {
       const screenshots = Array.isArray(app.screenshots) && app.screenshots.length
-        ? `<section class="screenshot-section"><span class="detail-label">スクリーンショット</span><div class="screenshot-grid">${app.screenshots.map((shot) => `<figure><img src="${root}/${escapeHtml(shot.src)}" alt="${escapeHtml(shot.alt || app.name + 'のスクリーンショット')}" loading="lazy"></figure>`).join("")}</div></section>`
+        ? `<section class="screenshot-section"><span class="detail-label">スクリーンショット</span>${app.screenshotNotice ? `<p class="screenshot-notice">${escapeHtml(app.screenshotNotice)}</p>` : ""}<div class="screenshot-grid">${app.screenshots.map((shot) => `<figure><img src="${root}/${escapeHtml(shot.src)}" alt="${escapeHtml(shot.alt || app.name + 'のスクリーンショット')}" loading="lazy"></figure>`).join("")}</div></section>`
         : "";
       const storeInfo = app.storeUrl
         ? `<a class="text-link" href="${escapeHtml(app.storeUrl)}" target="_blank" rel="noopener noreferrer">App Storeで見る</a>`
