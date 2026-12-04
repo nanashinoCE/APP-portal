@@ -124,12 +124,12 @@ window.APP_CATALOG = [
       ]
     },
     screenshots: [
-      { src: "assets/images/medirepo-screens/01-home.png", alt: "ME Repair Reportのホーム画面" },
-      { src: "assets/images/medirepo-screens/02-registration.png", alt: "ME Repair Reportの修理依頼登録画面" },
-      { src: "assets/images/medirepo-screens/03-scan.png", alt: "ME Repair Reportのバーコード読み取り画面" },
-      { src: "assets/images/medirepo-screens/04-timeline.png", alt: "ME Repair Reportの対応タイムライン画面" },
-      { src: "assets/images/medirepo-screens/05-dashboard.png", alt: "ME Repair Reportのダッシュボード画面" },
-      { src: "assets/images/medirepo-screens/06-history.png", alt: "ME Repair Reportの修理依頼履歴画面" }
+      { src: "assets/images/medirepo-screens/01-home.png?v=20261204", alt: "ME Repair Reportのホーム画面" },
+      { src: "assets/images/medirepo-screens/02-registration.png?v=20261204", alt: "ME Repair Reportの修理依頼登録画面" },
+      { src: "assets/images/medirepo-screens/03-scan.png?v=20261204", alt: "ME Repair Reportのバーコード読み取り画面" },
+      { src: "assets/images/medirepo-screens/04-timeline.png?v=20261204", alt: "ME Repair Reportの対応タイムライン画面" },
+      { src: "assets/images/medirepo-screens/05-dashboard.png?v=20261204", alt: "ME Repair Reportのダッシュボード画面" },
+      { src: "assets/images/medirepo-screens/06-history.png?v=20261204", alt: "ME Repair Reportの修理依頼履歴画面" }
     ]
   },
   {
