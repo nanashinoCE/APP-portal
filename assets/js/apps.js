@@ -221,6 +221,15 @@ window.APP_CATALOG = [
       { src: "assets/images/dialyorder-screens/06-order-history.png", alt: "発注履歴の一覧画面" },
       { src: "assets/images/dialyorder-screens/07-dashboard-graph.png", alt: "発注量をグラフで示すダッシュボード" }
     ]
+  },
+  {
+    slug: "medreorder",
+    name: "MedReOrder",
+    category: "医療業務支援アプリ",
+    summary: "現在開発中です。機能や提供時期などの詳細は、確定後に掲載します。",
+    status: "development",
+    visual: "order",
+    icon: "assets/images/medreorder.png"
   }
 ];
 
