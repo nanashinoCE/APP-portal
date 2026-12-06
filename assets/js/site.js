@@ -86,13 +86,16 @@
       const features = Array.isArray(app.features) && app.features.length
         ? `<ul class="feature-list">${app.features.map((feature) => `<li>${escapeHtml(feature)}</li>`).join("")}</ul>`
         : "";
+      const introSections = Array.isArray(app.introSections) && app.introSections.length
+        ? `<article class="intro-sections">${app.introSections.map((section) => `<section class="intro-section"><h2>${escapeHtml(section.title)}</h2>${section.paragraphs ? section.paragraphs.map((paragraph) => `<p>${escapeHtml(paragraph)}</p>`).join("") : ""}${section.blocks ? section.blocks.map((block) => `<div class="intro-block">${block.heading ? `<h3>${escapeHtml(block.heading)}</h3>` : ""}${block.paragraphs ? block.paragraphs.map((paragraph) => `<p>${escapeHtml(paragraph)}</p>`).join("") : ""}${block.items ? `<ul>${block.items.map((item) => `<li>${escapeHtml(item)}</li>`).join("")}</ul>` : ""}</div>`).join("") : ""}${section.items ? `<ul>${section.items.map((item) => `<li>${escapeHtml(item)}</li>`).join("")}</ul>` : ""}</section>`).join("")}</article>`
+        : "";
       const releaseInfo = app.version || app.firstReleaseDate || app.latestReleaseDate
         ? `<div class="detail-columns release-columns"><div><span class="detail-label">最新バージョン</span><p>${app.version ? `Ver.${escapeHtml(app.version)}` : "未掲載"}</p></div><div><span class="detail-label">初回リリース</span><p>${app.firstReleaseDate ? escapeHtml(app.firstReleaseDate) : "未掲載"}</p></div><div><span class="detail-label">最新配信日</span><p>${app.latestReleaseDate ? escapeHtml(app.latestReleaseDate) : "未掲載"}</p></div></div>`
         : "";
       const listingNote = app.status === "live"
         ? "App Storeで配信中です。最新の配信状況はApp Storeをご確認ください。"
         : "正式な情報が確定した項目から順次更新します。";
-      content = `<div class="detail-summary"><span class="detail-label">アプリ概要</span><h2>${escapeHtml(app.category)}</h2><p>${escapeHtml(app.summary || "アプリの詳細情報は準備中です。")}</p>${features}</div><div class="detail-columns"><div><span class="detail-label">配信状況</span><p>${escapeHtml(statuses[app.status] || statuses.unset)}</p></div><div><span class="detail-label">ストア</span><p>${storeInfo}</p></div></div>${releaseInfo}${screenshots}<div class="notice-card compact-notice"><span class="notice-icon" aria-hidden="true">i</span><div><h2>掲載情報について</h2><p>${escapeHtml(listingNote)}</p></div></div>`;
+      content = `<div class="detail-summary"><span class="detail-label">アプリ概要</span><h2>${escapeHtml(app.category)}</h2><p>${escapeHtml(app.summary || "アプリの詳細情報は準備中です。")}</p>${features}</div><div class="detail-columns"><div><span class="detail-label">配信状況</span><p>${escapeHtml(statuses[app.status] || statuses.unset)}</p></div><div><span class="detail-label">ストア</span><p>${storeInfo}</p></div></div>${releaseInfo}${screenshots}${introSections}<div class="notice-card compact-notice"><span class="notice-icon" aria-hidden="true">i</span><div><h2>掲載情報について</h2><p>${escapeHtml(listingNote)}</p></div></div>`;
     }
     appPage.innerHTML = `
       <section class="app-detail-hero"><a class="back-link" href="${root}/index.html#apps">アプリ一覧へ戻る</a><p class="eyebrow">${escapeHtml(app.name)} / ${escapeHtml(pageTitle)}</p><h1>${escapeHtml(app.name)}</h1><p class="detail-category">${escapeHtml(app.category)}</p><span class="pill pill-muted">${escapeHtml(statuses[app.status] || statuses.unset)}</span></section>
