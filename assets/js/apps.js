@@ -292,7 +292,7 @@ window.APP_CATALOG = [
   },
   {
     slug: "dialyorder",
-    name: "DialyOrder",
+    name: "DialyOrder （ダイアリーオーダー）",
     category: "透析液製剤発注支援アプリ",
     summary: "発注計算・使用実績・発注履歴・集計をひとつに。",
     features: [
@@ -357,12 +357,12 @@ window.APP_CATALOG = [
       }
     ],
     status: "live",
-    version: "1.0",
+    version: "1.1",
     firstReleaseDate: "2026年12月3日",
-    latestReleaseDate: "2026年12月3日",
+    latestReleaseDate: "2026年12月6日",
     visual: "order",
     icon: "assets/images/dialyorder.png",
-    storeUrl: "https://apps.apple.com/app/dialyorder-%E3%83%80%E3%82%A4%E3%82%A2%E3%83%AA%E3%83%BC%E3%82%AA%E3%83%BC%E3%83%80%E3%83%BC/id6838293566",
+    storeUrl: "https://apps.apple.com/jp/app/dialyorder-%E3%83%80%E3%82%A4%E3%82%A2%E3%83%AA%E3%83%BC%E3%82%AA%E3%83%BC%E3%83%80%E3%83%BC/id6838293566",
     privacyPolicy: {
       updatedAt: "2026年11月30日",
       sections: [
