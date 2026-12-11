@@ -292,7 +292,8 @@ window.APP_CATALOG = [
   },
   {
     slug: "dialyorder",
-    name: "DialyOrder （ダイアリーオーダー）",
+    name: "DialyOrder",
+    reading: "ダイアリーオーダー",
     category: "透析液製剤発注支援アプリ",
     summary: "発注計算・使用実績・発注履歴・集計をひとつに。",
     features: [
