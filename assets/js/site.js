@@ -64,18 +64,22 @@
       return;
     }
     const page = appPage.dataset.page || "overview";
+    const appContactUrl = app.supportUrl || settings.contactUrl;
     const pageTitle = page === "privacy" ? "プライバシーポリシー" : page === "support" ? "サポート" : "アプリ紹介";
     let content = "";
     if (page === "privacy") {
       content = app.privacyUrl
         ? `<div class="notice-card"><span class="notice-icon" aria-hidden="true">i</span><div><h2>プライバシーポリシー</h2><p>${escapeHtml(app.name)}のプライバシーポリシーは、次のページで公開されています。</p><a class="button button-primary external-link" href="${escapeHtml(app.privacyUrl)}" target="_blank" rel="noopener noreferrer">プライバシーポリシーを確認する</a></div></div>`
         : app.privacyPolicy
-          ? `<article class="privacy-policy"><p>最終更新日：${escapeHtml(app.privacyPolicy.updatedAt)}</p>${app.privacyPolicy.sections.map((section) => `<section class="policy-section"><h2>${escapeHtml(section.title)}</h2>${section.paragraphs.map((paragraph) => `<p>${escapeHtml(paragraph)}</p>`).join("")}${section.contactLink && settings.contactUrl ? `<p><a class="text-link external-link" href="${escapeHtml(settings.contactUrl)}" target="_blank" rel="noopener noreferrer">お問い合わせフォーム</a></p>` : ""}</section>`).join("")}</article>`
+          ? `<article class="privacy-policy"><p>最終更新日：${escapeHtml(app.privacyPolicy.updatedAt)}</p>${app.privacyPolicy.sections.map((section) => `<section class="policy-section"><h2>${escapeHtml(section.title)}</h2>${section.paragraphs.map((paragraph) => `<p>${escapeHtml(paragraph)}</p>`).join("")}${section.contactLink && appContactUrl ? `<p><a class="text-link external-link" href="${escapeHtml(appContactUrl)}" target="_blank" rel="noopener noreferrer">お問い合わせフォーム</a></p>` : ""}</section>`).join("")}</article>`
         : `<div class="notice-card"><span class="notice-icon" aria-hidden="true">i</span><div><h2>正式な内容は未掲載です</h2><p>${escapeHtml(app.name)}のプライバシーポリシーは現在準備中です。正式な文書が確定した後、このページを更新します。</p></div></div><p class="placeholder-note">このページは公開前の仮ページです。正式なプライバシーポリシーとして使用しないでください。</p>`;
     } else if (page === "support") {
-      content = settings.contactUrl
-        ? `<div class="notice-card"><span class="notice-icon" aria-hidden="true">?</span><div><h2>${escapeHtml(app.name)}のお問い合わせ</h2><p>お問い合わせフォームからご連絡ください。内容を確認のうえ、個別に対応します。</p><a class="button button-primary external-link" href="${escapeHtml(settings.contactUrl)}" target="_blank" rel="noopener noreferrer">お問い合わせフォーム</a></div></div>`
+      content = appContactUrl
+        ? `<div class="notice-card"><span class="notice-icon" aria-hidden="true">?</span><div><h2>${escapeHtml(app.name)}のお問い合わせ</h2><p>お問い合わせフォームからご連絡ください。患者を識別できる情報や診療情報は入力しないでください。</p><a class="button button-primary external-link" href="${escapeHtml(appContactUrl)}" target="_blank" rel="noopener noreferrer">お問い合わせフォーム</a></div></div>`
         : `<div class="notice-card"><span class="notice-icon" aria-hidden="true">?</span><div><h2>サポート情報は準備中です</h2><p>${escapeHtml(app.name)}のサポート窓口・対応方法は未設定です。情報が確定次第、このページを更新します。</p></div></div><p class="placeholder-note">お問い合わせ先や受付条件は、確定後に掲載します。</p>`;
+      if (Array.isArray(app.supportFaq)) {
+        content += `<article class="intro-sections"><section class="intro-section"><h2>よくある質問</h2>${app.supportFaq.map((faq) => `<div class="intro-block"><h3>${escapeHtml(faq.question)}</h3><p>${escapeHtml(faq.answer)}</p></div>`).join("")}</section></article>`;
+      }
     } else {
       const screenshots = Array.isArray(app.screenshots) && app.screenshots.length
         ? `<section class="screenshot-section"><span class="detail-label">スクリーンショット</span>${app.screenshotNotice ? `<p class="screenshot-notice">${escapeHtml(app.screenshotNotice)}</p>` : ""}<div class="screenshot-grid">${app.screenshots.map((shot) => `<figure><img src="${root}/${escapeHtml(shot.src)}" alt="${escapeHtml(shot.alt || app.name + 'のスクリーンショット')}" loading="lazy"></figure>`).join("")}</div></section>`
