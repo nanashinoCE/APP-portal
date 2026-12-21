@@ -742,7 +742,33 @@ window.APP_CATALOG = [
         "contactLink": true
       }
     ]
-  }
+  },
+  "screenshots": [
+    {
+      "src": "assets/images/dialyqc-screens/01-home.png",
+      "alt": "Dialy QCのホーム画面と今日の状況"
+    },
+    {
+      "src": "assets/images/dialyqc-screens/02-test-schedule.png",
+      "alt": "ET・生菌検査の予定と装置管理"
+    },
+    {
+      "src": "assets/images/dialyqc-screens/03-pdf-email.png",
+      "alt": "報告書PDFの作成とメール送信"
+    },
+    {
+      "src": "assets/images/dialyqc-screens/04-daily-inspection.png",
+      "alt": "毎日の装置点検と検査の記録"
+    },
+    {
+      "src": "assets/images/dialyqc-screens/05-highlight-graph.png",
+      "alt": "強調値を確認するグラフ画面"
+    },
+    {
+      "src": "assets/images/dialyqc-screens/06-maintenance.png",
+      "alt": "ETRF・部品交換・点検の期限管理"
+    }
+  ]
 }
 ];
 
