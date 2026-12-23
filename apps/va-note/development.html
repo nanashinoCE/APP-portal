@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <!-- Google Tag Manager -->
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TZ7QTXBR"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+  <!-- End Google Tag Manager -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VA Note 開発の経緯｜臨床工学技士の経験を活かしたVA管理アプリ — 臨床工学DX Lab</title>
+  <meta name="description" content="1,000件以上のシャントエコー経験をもとに VA Note を開発した経緯を紹介します。記録管理の課題、画面設計、VA管理の統一フォーマットへの活用について説明します。">
+  <link rel="canonical" href="https://nanashinoce.github.io/APP-portal/apps/va-note/development.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="臨床工学DX Lab">
+  <meta property="og:title" content="VA Note 開発の経緯｜臨床工学技士の経験を活かしたVA管理アプリ">
+  <meta property="og:description" content="シャントエコーの記録管理の課題と、現場での実用性を重視した VA Note の開発経緯を紹介します。">
+  <meta property="og:url" content="https://nanashinoce.github.io/APP-portal/apps/va-note/development.html">
+  <meta property="og:image" content="https://nanashinoce.github.io/APP-portal/assets/images/ogp.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="../../assets/css/styles.css?v=20261223-1">
+  <script src="../../assets/js/site.js?v=20261206-2" defer></script>
+</head>
+<body data-root="../..">
+  <a class="skip-link" href="#main">本文へ移動</a>
+  <header class="site-header" data-site-header></header>
+  <main id="main">
+    <article>
+      <header class="app-detail-hero">
+        <a class="back-link" href="index.html">VA Note のアプリ紹介へ戻る</a>
+        <p class="eyebrow">VA Note / 開発の経緯</p>
+        <h1>VA Note 開発の経緯</h1>
+        <p class="detail-category">臨床工学技士の経験を活かしたVA管理アプリ</p>
+      </header>
+      <div class="detail-content">
+        <div class="intro-sections">
+          <section class="intro-section">
+            <h2>1. 開発の背景</h2>
+            <p>これまで、シャントエコーやVAIVTの情報は表計算ソフトで管理していました。しかし、患者情報のセキュリティや、過去の検査データの閲覧性に課題を感じていました。</p>
+            <p>患者ごとの検査履歴や画像、VAIVTの治療履歴を、より確認しやすい形で管理したいと考えたことが、開発のきっかけです。</p>
+          </section>
+          <section class="intro-section">
+            <h2>2. VA Noteを開発した理由</h2>
+            <p>シャントエコーやVAIVTの情報管理に特化したデータベースは、費用の面で導入のハードルがありました。</p>
+            <p>私はこれまでに1,000件以上のシャントエコーを経験してきました。また、長年の臨床工学技士としての業務経験や、学術発表、資格取得を通じて得た知識を活かし、現場で実用的に使えるアプリを作りたいと考えました。</p>
+            <p>VA Noteの開発では、現場での実用性を第一に考えています。</p>
+          </section>
+          <section class="intro-section">
+            <h2>3. 実装した主な機能</h2>
+            <ul>
+              <li>シャントエコーの記録管理</li>
+              <li>VAIVTの治療記録管理</li>
+              <li>シャント画像の管理</li>
+              <li>次回の検査・治療予定管理</li>
+              <li>匿名化したレポートの出力</li>
+            </ul>
+          </section>
+          <section class="intro-section">
+            <h2>4. 開発時に工夫した点</h2>
+            <div class="intro-block">
+              <h3>自施設の状況を把握するダッシュボード</h3>
+              <p>自施設の検査件数や治療実績、今後の予定を数値で把握しやすいように、ダッシュボードを設けました。</p>
+            </div>
+            <div class="intro-block">
+              <h3>予定患者の把握</h3>
+              <p>次回のシャントエコーやVAIVTの予定患者を確認しやすくし、検査や治療の予定管理に活用できるようにしました。</p>
+            </div>
+            <div class="intro-block">
+              <h3>職種を問わず理解しやすい画面構成</h3>
+              <p>臨床工学技士に加え、看護師などVA管理に関わる職種にも、記録内容や検査履歴を理解しやすい画面構成を意識しました。患者ごとの情報を整理し、必要な情報を確認しやすいレイアウトにしています。</p>
+            </div>
+            <div class="intro-block">
+              <h3>VA管理の標準化への対応</h3>
+              <p>VA管理指導士の取得を目指すスタッフがいる施設でも、検査記録や治療履歴の整理に活用できることを考えています。</p>
+              <p>また、施設内でVA管理の統一フォーマットを作成する際に、記録項目や情報の整理方法を検討する手助けとなることを目指しています。</p>
+            </div>
+            <div class="intro-block">
+              <h3>タブレットに適した操作性</h3>
+              <p>iPadでの使用を想定し、画面の見やすさやタッチ操作のしやすさを考慮しました。</p>
+            </div>
+            <div class="intro-block">
+              <h3>セキュリティへの配慮</h3>
+              <p>患者情報を扱うため、データの保存方法や本人認証、匿名化レポートなど、情報管理の安全性にも配慮しました。</p>
+            </div>
+          </section>
+          <section class="intro-section">
+            <h2>5. 今後の課題</h2>
+            <p>今後は、複数の端末で情報を共有できる仕組みを検討しています。</p>
+            <p>また、院内サーバーに接続し、複数の端末からリアルタイムで情報を更新できる仕組みも今後の課題です。</p>
+            <p>実現に向けては、院内ネットワークのセキュリティやアクセス権限、データの管理方法について検討が必要です。</p>
+          </section>
+        </div>
+        <p><a class="text-link" href="index.html">VA Note の機能・アプリ紹介を見る</a></p>
+      </div>
+    </article>
+  </main>
+  <footer class="site-footer" data-site-footer></footer>
+</body>
+</html>

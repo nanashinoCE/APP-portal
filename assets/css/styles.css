@@ -42,3 +42,5 @@ a:focus-visible,button:focus-visible{outline:3px solid #68a6df;outline-offset:4p
 @media(max-width:650px){.intro-sections{padding-top:22px}.intro-section{padding:22px 0}.intro-section h2{font-size:18px}.intro-section>p,.intro-block p,.intro-section ul{font-size:12px}.intro-block{margin-top:20px}.intro-block h3{font-size:14px}}
 .app-card-body>p{min-height:90px}.feature-list{margin:20px 0 0;padding:0;list-style:none}.feature-list li{position:relative;margin-top:12px;padding-left:20px;color:#526980;font-size:13px;line-height:1.9}.feature-list li:before{content:"";position:absolute;left:0;top:.72em;width:6px;height:6px;border-radius:50%;background:#6c91b1}
 @media(max-width:650px){.app-card-body>p{min-height:0}}
+
+.related-article{min-height:0;padding-top:0}
