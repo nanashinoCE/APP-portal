@@ -44,3 +44,13 @@ a:focus-visible,button:focus-visible{outline:3px solid #68a6df;outline-offset:4p
 @media(max-width:650px){.app-card-body>p{min-height:0}}
 
 .related-article{min-height:0;padding-top:0}
+
+.stories-section{padding-block:60px 85px}
+.story-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:18px}
+.story-card{display:flex;flex-direction:column;align-items:flex-start;padding:24px;border:1px solid var(--line);border-radius:8px;background:var(--wash)}
+.story-card .eyebrow{margin-bottom:8px;font-size:10px}
+.story-card h3{margin:0;color:var(--navy);font-size:20px}
+.story-card>p:not(.eyebrow){margin:10px 0 18px;color:var(--muted);font-size:14px;line-height:1.9}
+.story-card .text-link{margin-top:auto}
+.profile-link{margin:18px 0 0}
+@media(max-width:650px){.stories-section{padding-block:35px 60px}.story-card{padding:19px}}
