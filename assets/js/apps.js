@@ -821,6 +821,36 @@ window.APP_CATALOG = [
   "status": "development",
   "visual": "repair",
   "icon": "assets/images/kowarepo.png",
+  "screenshots": [
+    {
+      "src": "assets/images/kowarepo-screens/01-home.png",
+      "alt": "こわレポのホーム画面。新規修理依頼や依頼履歴、管理機器、ダッシュボードへの入口を表示"
+    },
+    {
+      "src": "assets/images/kowarepo-screens/02-registration.png",
+      "alt": "こわレポの新規修理依頼画面。発生日、報告者、機器、不具合を登録"
+    },
+    {
+      "src": "assets/images/kowarepo-screens/03-history.png",
+      "alt": "こわレポの修理依頼履歴。未対応や見積待ちなどの対応状況を一覧"
+    },
+    {
+      "src": "assets/images/kowarepo-screens/04-detail.png",
+      "alt": "こわレポの修理依頼詳細。機器情報や対応履歴、修理費用を確認"
+    },
+    {
+      "src": "assets/images/kowarepo-screens/05-timeline.png",
+      "alt": "こわレポの対応履歴タイムライン。ステータス変更や費用明細を時系列で表示"
+    },
+    {
+      "src": "assets/images/kowarepo-screens/06-mail-share.png",
+      "alt": "こわレポのメール共有画面。修理依頼内容をメールや専用ファイルで共有"
+    },
+    {
+      "src": "assets/images/kowarepo-screens/07-dashboard.png",
+      "alt": "こわレポのダッシュボード。修理費用や依頼件数を集計"
+    }
+  ],
   "privacyPolicy": {
     "updatedAt": "2026年12月24日",
     "sections": [
