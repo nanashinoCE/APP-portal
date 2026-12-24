@@ -58,3 +58,12 @@ a:focus-visible,button:focus-visible{outline:3px solid #68a6df;outline-offset:4p
 .primary-nav .nav-share{padding:8px 13px;border-radius:4px;background:#17283b;color:#fff;font-size:12px;font-weight:600;white-space:nowrap}
 .primary-nav .nav-share:hover{background:#304b66;color:#fff}
 @media(max-width:650px){.primary-nav .nav-share{margin-top:12px;text-align:center;border-bottom:0}}
+
+.brand-logo{display:block;width:255px;height:50px;object-fit:cover;object-position:center}
+.brand-footer .brand-logo{width:220px;height:44px}
+.hero-art{aspect-ratio:auto;background:transparent;border-radius:0}
+.hero-banner{display:block;width:100%;height:auto;border-radius:10px;box-shadow:0 18px 44px #173c5b14}
+.about-symbol{overflow:hidden;background:#fff}
+.about-symbol img{display:block;width:100%;height:100%;object-fit:cover;border-radius:50%}
+@media(max-width:850px){.brand-logo{width:225px;height:46px}}
+@media(max-width:650px){.brand-logo{width:190px;height:42px}.brand-footer .brand-logo{width:205px;height:42px}}
