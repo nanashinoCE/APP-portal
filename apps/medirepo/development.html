@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <!-- Google Tag Manager -->
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TZ7QTXBR"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+  <!-- End Google Tag Manager -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ME Repair Report 開発の経緯｜医療機器の修理依頼を支援するアプリ — 臨床工学DX Lab</title>
+  <meta name="description" content="医療機器の修理依頼で起きる情報不足や連絡の遅れに着目し、ME Repair Reportを開発した経緯を紹介。必要情報の入力、画像・動画、バーコード読み取りなどの工夫を解説します。">
+  <link rel="canonical" href="https://nanashinoce.github.io/APP-portal/apps/medirepo/development.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="臨床工学DX Lab">
+  <meta property="og:title" content="ME Repair Report 開発の経緯｜医療機器の修理依頼を支援するアプリ">
+  <meta property="og:description" content="修理依頼の情報不足や連絡の遅れを減らすために、臨床工学技士が設計した機能と工夫を紹介します。">
+  <meta property="og:url" content="https://nanashinoce.github.io/APP-portal/apps/medirepo/development.html">
+  <meta property="og:image" content="https://nanashinoce.github.io/APP-portal/assets/images/ogp.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="../../assets/css/styles.css?v=20261223-2">
+  <script src="../../assets/js/site.js?v=20261206-2" defer></script>
+</head>
+<body data-root="../..">
+  <a class="skip-link" href="#main">本文へ移動</a>
+  <header class="site-header" data-site-header></header>
+  <main id="main">
+    <article>
+      <header class="app-detail-hero">
+        <a class="back-link" href="index.html">ME Repair Report のアプリ紹介へ戻る</a>
+        <p class="eyebrow">ME REPAIR REPORT / 開発の経緯</p>
+        <h1>ME Repair Report 開発の経緯</h1>
+        <p class="detail-category">論文や学術発表の経験から生まれた医療機器修理連絡アプリ</p>
+      </header>
+      <div class="detail-content">
+        <div class="intro-sections">
+          <section class="intro-section">
+            <h2>医療機器の修理依頼を、早く・正確に伝えるために</h2>
+            <p>医療機器は日々の診療で使われており、故障や不具合が起こることがあります。限られた資産の中で医療機器を維持するには、不具合の認知から適切な対応につなげ、使用できない期間をできるだけ短くすることが大切です。</p>
+            <p>ME Repair Report（MEリペア）は、院内の医療機器修理依頼に必要な情報を集め、関係者へ伝えやすくすることを目指して開発しました。</p>
+          </section>
+          <section class="intro-section">
+            <h2>1. 開発の背景</h2>
+            <p>医療機器の修理依頼は、紙や電話で受け付ける方法や、医療機器管理システムを使う方法があります。</p>
+            <p>依頼に必要な情報がそろわず確認に時間がかかることや、不具合の認知が遅れる場合があります。電話連絡は、連絡を受ける側の時間や業務を妨げることがあり、やりとりの記録が残らないと依頼の確認を忘れてしまう可能性もあります。</p>
+          </section>
+          <section class="intro-section">
+            <h2>2. ME Repair Reportを開発した理由</h2>
+            <p>修理依頼の記録を残し、対応に必要な情報をそろえて伝えられるようにすることで、医療機器が使用できない期間の軽減につなげたいと考えました。</p>
+            <p>一方で、既存製品は導入費用が高額な場合があり、施設の業務に合わせて入力項目やフォーマットを調整しにくいことも課題でした。</p>
+            <p>臨床工学技士としての業務経験に加え、関連学会での発表、論文掲載、認定医療機器管理臨床工学技士の取得を通じて得た経験を、修理依頼の情報整理とアプリの設計に活かしています。</p>
+            <p>臨床工学技士や看護師など院内のスタッフと、SPD業者、医療機器メーカー、卸など、修理依頼に関わる人が必要な情報を共有できることを目指しました。</p>
+          </section>
+          <section class="intro-section">
+            <h2>3. 実装した主な機能</h2>
+            <ul>
+              <li>項目に沿って必要情報を入力する修理依頼</li>
+              <li>機器の状態を伝える画像・動画の添付</li>
+              <li>GS1バーコードやQRコードの読み取り</li>
+              <li>依頼内容を関係する複数の担当者へ伝えるための連絡機能</li>
+            </ul>
+          </section>
+          <section class="intro-section">
+            <h2>4. 開発時に工夫した点</h2>
+            <div class="intro-block">
+              <h3>バーコード読み取りで機器情報を入力しやすく</h3>
+              <p>機器の管理番号がどこに記載されているか分からない場合でも、GS1バーコードやQRコードを読み取って依頼情報を入力できるようにしました。番号を探して手入力する負担を減らすことを意図しています。</p>
+            </div>
+            <div class="intro-block">
+              <h3>関連部署から機器を選択</h3>
+              <p>医療機器の名称を毎回入力する手間を抑えるため、関連部署に紐づけた機器一覧から選べるようにしました。</p>
+            </div>
+            <div class="intro-block">
+              <h3>状況を画像や動画で共有</h3>
+              <p>文章だけでは伝わりにくい不具合の状態を、画像や動画を添えて説明できるようにしました。</p>
+            </div>
+            <div class="intro-block">
+              <h3>関係者へ必要な情報を届ける</h3>
+              <p>修理依頼に関わる複数の職種や担当者へ、必要な情報を同時に伝えられるように整えました。</p>
+            </div>
+          </section>
+          <section class="intro-section">
+            <h2>5. 今後の課題</h2>
+            <p>今後の課題として、サーバーを使った複数端末間のリアルタイム同期があります。また、Androidへの対応も検討事項です。</p>
+            <p>実現にあたっては、情報共有の方法やアクセス権限、院内ネットワークとの接続などを検討する必要があります。</p>
+          </section>
+        </div>
+        <p><a class="text-link" href="index.html">ME Repair Report の機能・アプリ紹介を見る</a></p>
+      </div>
+    </article>
+  </main>
+  <footer class="site-footer" data-site-footer></footer>
+</body>
+</html>
