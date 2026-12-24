@@ -11,7 +11,7 @@
   if (header) {
     header.innerHTML = `
       <div class="header-inner">
-        <a class="brand" href="${root}/index.html" aria-label="臨床工学DX Lab トップページ"><img class="brand-logo" src="${root}/assets/images/site-wordmark.png" alt=""></a>
+        <a class="brand" href="${root}/index.html" aria-label="臨床工学DX Lab トップページ"><img class="brand-mark-image" src="${root}/assets/images/medical-dx-cross.png" alt=""><span class="brand-name">臨床工学DX Lab<small>Clinical Engineering DX Lab</small></span></a>
         <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span><span class="sr-only">メニュー</span></button>
         <nav class="primary-nav" id="primary-nav" aria-label="メインナビゲーション">
           <a href="${root}/index.html#apps">アプリ一覧</a><a href="${root}/index.html#approach">医療DX・業務改善</a><a href="${root}/index.html#about">サイトについて</a><a class="nav-contact" href="${root}/index.html#contact">お問い合わせ</a><a class="nav-share" data-x-share target="_blank" rel="noopener noreferrer">𝕏で投稿</a>
@@ -32,7 +32,7 @@
   const footer = document.querySelector("[data-site-footer]");
   if (footer) {
     footer.innerHTML = `
-      <div class="footer-main"><a class="brand brand-footer" href="${root}/index.html"><img class="brand-logo" src="${root}/assets/images/site-wordmark.png" alt=""></a><p>医療現場の課題を、技術と研究で解決する。</p></div>
+      <div class="footer-main"><a class="brand brand-footer" href="${root}/index.html"><img class="brand-mark-image" src="${root}/assets/images/medical-dx-cross.png" alt=""><span class="brand-name">臨床工学DX Lab<small>Clinical Engineering DX Lab</small></span></a><p>医療現場の課題を、技術と研究で解決する。</p></div>
       <div class="footer-bottom"><span>© 臨床工学DX Lab</span><nav aria-label="フッターナビゲーション"><a href="${root}/index.html#apps">アプリ一覧</a><a href="${root}/index.html#about">サイトについて</a><a href="${root}/index.html#contact">お問い合わせ</a></nav></div>`;
   }
 
