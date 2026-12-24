@@ -58,7 +58,7 @@
       <article class="app-card app-card-${escapeHtml(app.visual)}">
         <a class="app-card-link" href="${root}/apps/${escapeHtml(app.slug)}/index.html" aria-label="${escapeHtml(app.name)}の紹介ページ">
           <div class="app-visual ${escapeHtml(app.visual)}-visual${app.icon ? " has-app-icon" : ""}">${app.icon ? iconImage(app) : visual(app.visual)}<span class="visual-wordmark">${escapeHtml(app.name)}</span></div>
-          <div class="app-card-body"><div class="app-card-top"><span class="app-index">APP 0${index + 1}</span><span class="pill pill-muted">${escapeHtml(statuses[app.status] || statuses.unset)}</span></div>
+          <div class="app-card-body"><div class="app-card-top"><span class="app-index">APP ${String(index + 1).padStart(3, "0")}</span><span class="pill pill-muted">${escapeHtml(statuses[app.status] || statuses.unset)}</span></div>
             <h3>${escapeHtml(app.name)}${app.reading ? `<span class="app-reading">${escapeHtml(app.reading)}</span>` : ""}</h3>
             <p>${escapeHtml(app.category)}<br>${escapeHtml(app.summary || "")}</p><span class="text-link">アプリについて</span>
           </div>
