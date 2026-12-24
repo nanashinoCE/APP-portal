@@ -54,3 +54,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #68a6df;outline-offset:4p
 .story-card .text-link{margin-top:auto}
 .profile-link{margin:18px 0 0}
 @media(max-width:650px){.stories-section{padding-block:35px 60px}.story-card{padding:19px}}
+
+.primary-nav .nav-share{padding:8px 13px;border-radius:4px;background:#17283b;color:#fff;font-size:12px;font-weight:600;white-space:nowrap}
+.primary-nav .nav-share:hover{background:#304b66;color:#fff}
+@media(max-width:650px){.primary-nav .nav-share{margin-top:12px;text-align:center;border-bottom:0}}

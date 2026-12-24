@@ -14,9 +14,19 @@
         <a class="brand" href="${root}/index.html" aria-label="臨床工学DX Lab トップページ"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span class="brand-name">臨床工学DX Lab<small>Clinical Engineering DX Lab</small></span></a>
         <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span><span class="sr-only">メニュー</span></button>
         <nav class="primary-nav" id="primary-nav" aria-label="メインナビゲーション">
-          <a href="${root}/index.html#apps">アプリ一覧</a><a href="${root}/index.html#approach">医療DX・業務改善</a><a href="${root}/index.html#about">サイトについて</a><a class="nav-contact" href="${root}/index.html#contact">お問い合わせ</a>
+          <a href="${root}/index.html#apps">アプリ一覧</a><a href="${root}/index.html#approach">医療DX・業務改善</a><a href="${root}/index.html#about">サイトについて</a><a class="nav-contact" href="${root}/index.html#contact">お問い合わせ</a><a class="nav-share" data-x-share target="_blank" rel="noopener noreferrer">𝕏で投稿</a>
         </nav>
       </div>`;
+  }
+
+  const shareLink = document.querySelector("[data-x-share]");
+  if (shareLink) {
+    const canonicalUrl = document.querySelector('link[rel="canonical"]')?.href || window.location.href;
+    const shareUrl = new URL("https://twitter.com/intent/tweet");
+    shareUrl.searchParams.set("text", document.title);
+    shareUrl.searchParams.set("url", canonicalUrl);
+    shareLink.href = shareUrl.toString();
+    shareLink.setAttribute("aria-label", "このページをXに投稿");
   }
 
   const footer = document.querySelector("[data-site-footer]");
