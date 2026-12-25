@@ -476,9 +476,9 @@ window.APP_CATALOG = [
       }
     ],
     status: "live",
-    version: "1.0.1",
+    version: "1.1",
     firstReleaseDate: "2026年12月11日",
-    latestReleaseDate: "2026年12月13日",
+    latestReleaseDate: "2026年12月24日",
     visual: "order",
     icon: "assets/images/medreorder.png",
     storeUrl: "https://apps.apple.com/jp/app/medreorder-%E3%83%A1%E3%83%89%E3%83%AA%E3%82%AA%E3%83%BC%E3%83%80%E3%83%BC/id6844320976",
