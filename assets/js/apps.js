@@ -2,6 +2,7 @@
 window.APP_CATALOG = [
   {
     slug: "va-note",
+    language: "Swift",
     name: "VA Note",
     category: "バスキュラーアクセス管理支援アプリ",
     summary: "シャントエコーからVAIVT、画像管理までを一つの端末で管理。",
@@ -112,6 +113,7 @@ window.APP_CATALOG = [
   },
   {
     slug: "medirepo",
+    language: "Swift",
     name: "ME Repair Report",
     reading: "MEリペア",
     category: "医療機器の修理依頼・対応履歴管理アプリ",
@@ -292,6 +294,7 @@ window.APP_CATALOG = [
   },
   {
     slug: "dialyorder",
+    language: "Swift",
     name: "DialyOrder",
     reading: "ダイアリーオーダー",
     category: "透析液製剤発注支援アプリ",
@@ -439,6 +442,7 @@ window.APP_CATALOG = [
   },
   {
     slug: "medreorder",
+    language: "Flutter（Dart）",
     name: "MedReOrder",
     reading: "メドリオーダー",
     category: "医療材料の発注・受注管理アプリ",
@@ -573,6 +577,7 @@ window.APP_CATALOG = [
   },
   {
   "slug": "dialyqc",
+  language: "Flutter（Dart）",
   "name": "Dialy QC",
   "reading": "ダイアリー キューシー",
   "category": "透析液水質管理アプリ",
@@ -773,6 +778,7 @@ window.APP_CATALOG = [
 },
   {
   "slug": "kowarepo",
+  language: "Flutter（Dart）",
   "name": "こわレポ",
   "category": "故障報告・修理費用管理アプリ",
   "summary": "一般企業や介護施設などの故障報告から修理対応、費用の記録までをまとめて管理するアプリです。",

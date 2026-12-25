@@ -84,3 +84,5 @@ a:focus-visible,button:focus-visible{outline:3px solid #68a6df;outline-offset:4p
   .hero h1{font-size:clamp(28px,4vw,32px)}
   .hero-lede{font-size:13px}
 }
+
+.app-meta-columns{grid-template-columns:repeat(auto-fit,minmax(110px,1fr))}
