@@ -812,7 +812,7 @@ window.APP_CATALOG = [
         {
           "heading": "共有とバックアップ",
           "paragraphs": [
-            "PDFやメール、専用ファイルで情報を共有できます。CSVの入出力やバックアップ・復元にも対応する設計です。"
+            "PDFやメール、専用ファイルで情報を共有できます。CSVの入出力やバックアップ・復元にも対応しています。"
           ]
         }
       ]
@@ -820,11 +820,15 @@ window.APP_CATALOG = [
     {
       "title": "利用上の注意",
       "paragraphs": [
-        "現在開発中です。機能や対応環境は変更される場合があります。患者・入居者の氏名や顔など、個人を識別できる情報は入力・添付しないでください。"
+        "患者・入居者の氏名や顔など、個人を識別できる情報は入力・添付しないでください。"
       ]
     }
   ],
-  "status": "development",
+  "status": "live",
+  "version": "1.0",
+  "firstReleaseDate": "2026年12月26日",
+  "latestReleaseDate": "2026年12月26日",
+  "storeUrl": "https://apps.apple.com/jp/app/%E3%81%93%E3%82%8F%E3%83%AC%E3%83%9D/id6850639202",
   "visual": "repair",
   "icon": "assets/images/kowarepo.png",
   "screenshots": [
@@ -858,12 +862,12 @@ window.APP_CATALOG = [
     }
   ],
   "privacyPolicy": {
-    "updatedAt": "2026年12月24日",
+    "updatedAt": "2026年12月26日",
     "sections": [
       {
         "title": "1. 適用範囲",
         "paragraphs": [
-          "本ポリシーは、こわレポ（以下「本アプリ」）における情報の取り扱いを説明します。運営者はAPP PORTAL（開発者：nanashinoCE）です。本アプリは現在開発中です。"
+          "本ポリシーは、こわレポ（以下「本アプリ」）における情報の取り扱いを説明します。運営者はAPP PORTAL（開発者：nanashinoCE）です。"
         ]
       },
       {
