@@ -595,7 +595,7 @@ window.APP_CATALOG = [
     {
       "title": "Dialy QCについて",
       "paragraphs": [
-        "透析施設の臨床工学技士・看護師などの医療スタッフ向けに、透析用水・透析液の水質と関連装置の管理記録をまとめるアプリです。iPhone（iOS）・iPad（iPadOS）に対応し、日本語で利用できます。無料配信を予定しています。アカウント登録は不要です。"
+        "透析施設の臨床工学技士・看護師などの医療スタッフ向けに、透析用水・透析液の水質と関連装置の管理記録をまとめるアプリです。iPhone（iOS）・iPad（iPadOS）に対応し、日本語で利用できます。無料で配信中です。アカウント登録は不要です。"
       ]
     },
     {
@@ -660,7 +660,11 @@ window.APP_CATALOG = [
       ]
     }
   ],
-  "status": "development",
+  "status": "live",
+  "version": "1.0",
+  "firstReleaseDate": "2026年12月29日",
+  "latestReleaseDate": "2026年12月29日",
+  "storeUrl": "https://apps.apple.com/jp/app/dialy-qc/id6849530008",
   "visual": "order",
   "icon": "assets/images/dialyqc.png",
   "supportUrl": "https://docs.google.com/forms/d/e/1FAIpQLSfK-ASZDN32Ryd7DOtpYbUPvWYXWcq7Z39MqnnZ5CWCZz0kIw/viewform",
