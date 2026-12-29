@@ -2,7 +2,7 @@
 window.APP_CATALOG = [
   {
     slug: "va-note",
-    language: "Swift",
+    language: "Flutter（Dart）",
     name: "VA Note",
     category: "バスキュラーアクセス管理支援アプリ",
     summary: "シャントエコーからVAIVT、画像管理までを一つの端末で管理。",
@@ -16,6 +16,7 @@ window.APP_CATALOG = [
         title: "VA Noteについて",
         paragraphs: [
           "シャント管理の記録を、iPad 1台にまとめる。",
+          "Ver.2.6から、開発環境をSwiftからFlutter（Dart）に変更しました。",
           "VA Noteは、血液透析患者さんのバスキュラーアクセス（VA）管理のためのiPadアプリです。シャントエコー、VAIVT、写真、次回予定といった、紙やExcelに散らばりがちな情報を患者さんごとに一か所へ集めます。必要なときにすぐ振り返れ、レポートはそのままPDFにしてカンファレンスや紹介先との共有に使えます。",
           "データはiPadの中だけに暗号化して保存します。ネットワーク接続もアカウント登録も不要なので、施設の端末1台からすぐに始められます。"
         ]
@@ -95,9 +96,9 @@ window.APP_CATALOG = [
       }
     ],
     status: "live",
-    version: "2.5",
+    version: "2.6",
     firstReleaseDate: "2026年7月6日",
-    latestReleaseDate: "2026年12月23日",
+    latestReleaseDate: "2026年12月30日",
     screenshotNotice: "掲載している画像は開発時に作成したサンプルです。画像内の氏名・ID・測定値・画像などは加工または架空のデータであり、実在の患者データは使用していません。",
     visual: "vascular",
     icon: "assets/images/va-note.png",
