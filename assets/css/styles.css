@@ -32,6 +32,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #68a6df;outline-offset:4p
 @media(min-width:651px) and (max-width:850px){.hero h1{font-size:clamp(32px,4.4vw,38px)}}
 @media(max-width:650px){.hero h1{font-size:clamp(24px,7vw,35px)}}
 .has-app-icon{background:#f7f9fb}.has-app-icon .app-icon-image{position:relative;inset:auto;z-index:2;width:min(148px,78%);height:auto;aspect-ratio:1;object-fit:contain;border:1px solid #e8edf2;border-radius:17px;background:#fff;box-shadow:0 10px 30px #193c5b12}.has-app-icon .visual-wordmark{display:none}
+.vascular-visual.has-app-icon::before,.vascular-visual.has-app-icon::after{content:none}
 .external-link{margin-top:18px}.contact-button{margin-top:18px}.contact-status span{background:#5c9b78}
 .app-card-body>p{min-height:90px}.feature-list{margin:20px 0 0;padding:0;list-style:none}.feature-list li{position:relative;margin-top:12px;padding-left:20px;color:#526980;font-size:13px;line-height:1.9}.feature-list li:before{content:"";position:absolute;left:0;top:.72em;width:6px;height:6px;border-radius:50%;background:#6c91b1}
 @media(max-width:650px){.app-card-body>p{min-height:0}}
