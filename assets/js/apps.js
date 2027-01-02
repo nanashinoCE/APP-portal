@@ -96,9 +96,9 @@ window.APP_CATALOG = [
       }
     ],
     status: "live",
-    version: "2.6",
+    version: "3.0",
     firstReleaseDate: "2026年7月6日",
-    latestReleaseDate: "2026年12月30日",
+    latestReleaseDate: "2027年1月2日",
     screenshotNotice: "掲載している画像は開発時に作成したサンプルです。画像内の氏名・ID・測定値・画像などは加工または架空のデータであり、実在の患者データは使用していません。",
     visual: "vascular",
     icon: "assets/images/va-note.png",
